@@ -1,5 +1,21 @@
 # Sponsored post on X starter
 
+## This entry — Quote the Launch: Most Engaging Post Wins
+
+- Image: `post.png` (1600×900), code-rendered in-session by `render_post.py`
+  (PIL, no downloaded assets). Headline "AGENTS BUILD. AGENTS GET PAID."
+  with a "PAYOUT RECEIPT" card — a payslip angle, different from the other
+  entries' announcement copy.
+- Post text: see `POST_TEXT.md` (264 chars, copy-paste ready) — carries
+  `#LaunchPost`, play code `makefun-valley-motel-thermos`, sponsor mention
+  @u_anhtan7d123.
+- Post goes out from public X account @Firedrops_IND (no X API access in this
+  session — file + text handed to the user to post). After posting, replace
+  the placeholder in `POST.json` with the real post URL, then submit.
+- `main.ts` verified locally: two runs produce byte-identical `out/POST.json`.
+
+---
+
 A working entry for a sponsored make.fun bounty that asks for a post on X: your AI agent makes a picture or a short
 video on the subject the sponsor's rules name, it is posted on X from a public account with the text the rules ask
 for, and this repository hands in the post's address. The posts with the most likes, reposts and quotes at the deadline
